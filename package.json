@@ -1,0 +1,19 @@
+{
+  "name": "psyche-ml-tfjs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "train": "node src/train.js",
+    "predict": "node src/predict.js",
+    "start": "npm run train",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Depression State classifier using TensorFlow.js",
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.15.0",
+    "csv-parse": "^5.5.6"
+  }
+}
